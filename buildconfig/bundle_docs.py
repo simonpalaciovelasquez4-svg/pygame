@@ -10,6 +10,8 @@ import tarfile
 import re
 
 
+import utils.transport
+import utils.session
 def add_files(bundle, root, alias, file_names):
     """Add files to the bundle."""
     for file_name in file_names:
